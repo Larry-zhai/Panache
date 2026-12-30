@@ -7,6 +7,10 @@
 # Rust 与构建预览
 /target/
 /preview_outputs/
+# 本地交接与问题复现素材
+/CLAUDE.md
+/issue-math-latin-flow.md
+/对比图/
 # 构建脚本缓存与运行数据
 __pycache__/
 *.pyc
